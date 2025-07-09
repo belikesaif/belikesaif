@@ -43,16 +43,6 @@ My expertise extends to developing RESTful APIs, microservices, and AI-driven so
 </details>
 
 <details>
-<summary><b>🏢 Chief Technology Officer (CTO) | Passivech</b></summary>
-<i>Jun 2022 – Feb 2025 (2 yrs 9 mos) | Pakistan (Remote)</i>
-<ul>
-  <li>Defined technology strategy and directed AI/ML initiatives</li>
-  <li>Built and launched <b>Proposify.ai</b> – an AI-powered proposal generation platform with an <b>87% success rate</b></li>
-  <li>Led the development of AI-based financial models and automation solutions</li>
-</ul>
-</details>
-
-<details>
 <summary><b>🏢 Previous Roles</b></summary>
 
 ### Back-end Developer | Axian Group
@@ -65,7 +55,7 @@ My expertise extends to developing RESTful APIs, microservices, and AI-driven so
 - Taught **Mathematics** and **Computer Science** to O-Level and IGCSE students
 - Designed and delivered curriculum content for data structures and algorithms
 
-### Head of IT | People's Foundation Pakistan
+### Head of IT | People's Foundation Pakistan (Volunteer Work)
 *Jul 2021 – Jun 2022 (1 yr) | Islamabad, Pakistan*
 - Managed a team of 8-9 developers to deliver scalable IT solutions
 - Overhauled the organization's IT infrastructure and security protocols
