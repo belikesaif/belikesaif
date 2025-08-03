@@ -33,7 +33,7 @@ My expertise extends to developing RESTful APIs, microservices, and AI-driven so
 
 <details open>
 <summary><b>🏢 Software Engineer | Axian Group</b></summary>
-<i>Sep 2024 – Present (7 months) | Islamabad, Pakistan (Hybrid)</i>
+<i>Sep 2024 – Present | Islamabad, Pakistan (Hybrid)</i>
 <ul>
   <li>Developed high-performance RESTful APIs using <b>.NET Core</b> and <b>PostgreSQL</b></li>
   <li>Engineered dynamic SPAs with <b>Angular 18</b> and ensured data consistency with optimized DB queries</li>
