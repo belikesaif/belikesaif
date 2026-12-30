@@ -1,4 +1,4 @@
-<a href="https://belikesaif.vercel.app"><img src="assets/banner.webp" width="100%" alt="Saif Ur Rehman, sitting in a black shalwar kameez while the scene behind him turns from a photo into embroidery"></a>
+<a href="https://belikesaif.vercel.app"><img src="assets/saif-ur-rehman.webp" width="100%" alt="Saif Ur Rehman, sitting in a black shalwar kameez while the scene behind him turns from a photo into embroidery"></a>
 
 I lead AI adoption for more than 150 people at Axian Group, and I build payment products and AI agents. I'm based in Islamabad, Pakistan.
 
