@@ -18,6 +18,10 @@ I lead AI adoption for more than 150 people at Axian Group, and I build payment 
 
 **[FireFunc](https://firefunc.com)** gives an engineering team AI agents that each have one job, one owner and hard limits. They stop for a person before anything ships.
 
+<a href="https://www.youtube.com/@Quietmost"><img src="assets/quietmost.png" height="48" alt="Quietmost Studio"></a>
+
+**[Quietmost Studio](https://www.youtube.com/@Quietmost)** is my small film studio. We make short films about people, work and what comes next. The first one is *2027, In Review*.
+
 **Mawad, Saudi Arabia.** A construction chatbot on WhatsApp that answers from unstructured data.
 
 **AIP, Agent Interface Protocol.** In progress. More when I can say it.
@@ -27,6 +31,11 @@ I lead AI adoption for more than 150 people at Axian Group, and I build payment 
 <img src="assets/young-minds-forum.png" height="48" alt="Young Minds Forum">
 
 I lead the AI and data chapter at Young Minds Forum in Islamabad. I run workshops, help with hackathons and speak at meetups. At ICPC Asia Topi our team [finished in the top 20](https://icpc.global/regionals/finder/Asia-Topi-2024/standings).
+
+## Education
+
+- **Aspire Leaders Program**, Aspire Institute, 2026
+- **Bachelor of Computer Science**, Capital University of Science & Technology, 2021 to 2025
 
 ## Writing
 
